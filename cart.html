@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KPSS jewellery - Cart</title>
+    <style>
+        body { font-family: 'Poppins', sans-serif; margin: 0; padding: 0; background-color: #f8f8f8; }
+        header { background-image: url("https://i.pinimg.com/736x/13/af/ee/13afee753e978bb5dba81469dbf1fce7.jpg"); color: rgb(28, 27, 27); padding: 1rem 0; text-align: center; font-family: 'Nosifer';background-size: cover; }
+        .cart { width: 60%; margin: 40px auto; background: rgba(172, 100, 100, 0.845); padding: 20px; border-radius: 10px; box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); }
+        .cart-item { display: flex; align-items: center; justify-content: space-between; padding: 15px; border-bottom: 1px solid #ddd; }
+        .cart-item img { width: 80px; height: 80px; border-radius: 8px; margin-right: 15px; }
+        .cart-item button { background-color: hsla(355, 98%, 38%, 0.92); color: white; border: none; padding: 8px 12px; cursor: pointer; border-radius: 5px; }
+        #cart-summary { text-align: right; margin-top: 20px; }
+        button{
+            background-color: rgb(253, 247, 247);
+        }
+    </style>
+</head>
+<body>
+    <header><h1>KPSS jewellery</h1></header>
+    <main>
+        <section class="cart">
+            <h2>Your Cart</h2>
+            <div id="cart-items"></div>
+            <div id="cart-summary">
+                <p>Total: ₹<span id="total-price">0</span></p>
+                <button onclick="checkout()">Proceed to Checkout </button>
+            </div>
+        </section>
+    </main>
+    <script>
+        function displayCart() {
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            let cartItemsContainer = document.getElementById('cart-items');
+            let totalPrice = 0;
+
+            cartItemsContainer.innerHTML = '';
+            if (cart.length === 0) {
+                cartItemsContainer.innerHTML = '<p>Your cart is empty.</p>';
+                return;
+            }
+
+            cart.forEach(item => {
+                let itemDiv = document.createElement('div');
+                itemDiv.classList.add('cart-item');
+                itemDiv.innerHTML = `<img src="${item.img}" alt="${item.name}"><div><h3>${item.name}</h3><p>Price: ₹${item.price}</p></div><button onclick="removeFromCart('${item.name}')">Remove</button>`;
+                cartItemsContainer.appendChild(itemDiv);
+                totalPrice += item.price;
+            });
+
+            document.getElementById('total-price').innerText = totalPrice;
+            localStorage.setItem('invoice', JSON.stringify({ items: cart, total: totalPrice }));
+        }
+
+        function removeFromCart(itemName) {
+            let cart = JSON.parse(localStorage.getItem('cart')) || [];
+            cart = cart.filter(item => item.name !== itemName);
+            localStorage.setItem('cart', JSON.stringify(cart));
+            displayCart();
+        }
+
+        function checkout() {
+            window.location.href = "payment.html";
+        }
+
+        window.onload = displayCart;
+    </script>
+</body>
+</html>

@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Payment -KPSS jewellery</title>
+    <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+    <main>
+        <section class="invoice">
+            <h2>Invoice</h2>
+            <div id="invoice-details"></div>
+            <p><strong>Total:</strong> ₹<span id="invoice-total">0</span></p>
+        </section>
+        <section class="payment">
+            <h2>Select Payment Method</h2>
+            <form id="payment-form">
+                <label><input type="radio" name="payment-method" value="credit-card" required> Credit Card</label><br>
+                <label><input type="radio" name="payment-method" value="debit-card"> Debit Card</label><br>
+                <label><input type="radio" name="payment-method" value="upi"> UPI</label><br>
+                <label><input type="radio" name="payment-method" value="cash-on-delivery"> Cash on Delivery</label><br><br>
+                <button type="submit">Proceed to Pay</button>
+            </form>
+        </section>
+    </main>
+    <script>
+        function displayInvoice() {
+            let invoice = JSON.parse(localStorage.getItem('invoice')) || { items: [], total: 0 };
+            let invoiceContainer = document.getElementById('invoice-details');
+            invoiceContainer.innerHTML = '';
+
+            invoice.items.forEach(item => {
+                let itemDiv = document.createElement('div');
+                itemDiv.innerHTML = `<p>${item.name} - ₹${item.price}</p>`;
+                invoiceContainer.appendChild(itemDiv);
+            });
+            document.getElementById('invoice-total').innerText = invoice.total;
+        }
+
+        document.getElementById('payment-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+            let selectedMethod = document.querySelector('input[name="payment-method"]:checked').value;
+            alert(`You selected ${selectedMethod}. Redirecting to payment gateway...`);
+            if (selectedMethod === 'cash-on-delivery') {
+                window.location.href = "order-confirmation.html";
+            } else {
+                window.location.href = "payment-gateway.html";
+            }
+        });
+
+        window.onload = displayInvoice;
+    </script>
+</body>
+</html>

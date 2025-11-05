@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KPSS jewellery Store</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nosifer&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <h1>KPSS jewellery</h1>
+    <nav>
+            <ul>
+                <li><a href="home.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="login.html">Login</a></li>
+                <a href="cart.html" id="cart-icon" style="color: rgb(235, 228, 228); "><img src="cart.jpg" alt="" style="height: 30px; width:30px ;"><span id="cart-count">0</span></a>
+            </ul>
+        </nav>
+</header>
+
+  <main>
+    <section class="hero">
+            <h2>Step into style</h2>
+            <p>Discover the perfect jewellery for every occasion.</p>
+            <div class="hero-image" style="width: 100%;;">
+                <img src="image.jpg" alt="" style="width: 70%;">
+            </div>
+            <div>
+                <button onclick="location.href='products.html'">View products</button>
+            </div>
+           
+            
+        </section>
+         <section class="product-list">
+            <h2>Our Products</h2>
+            <div style="display: flex;max-width: 100%;text-align: center;">
+        <div class="cont4" style="display: flex;">
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/a8/dc/7a/a8dc7a614f3c02d237d9e7d79d513d9e.jpg" alt="Diamond necklace" style="height: 50vh; width: 20vw;">
+            <h3>Diamond necklace</h3>
+            <p>Where elegance meets enduring quality.</p>
+            <p>price:8040</p>
+            <button onclick="addToCart('Diamond necklace',8040 , 'https://i.pinimg.com/736x/a8/dc/7a/a8dc7a614f3c02d237d9e7d79d513d9e.jpg')">Buy Now</button>        
+          </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/da/3e/29/da3e292a3682c643670e696b47c45561.jpg" alt="chain"  style="height: 50vh; width: 20vw;">
+            <h3>maple-leaf chain</h3>
+            <p>Modern designs, classic appeal.</p>
+            <p>price:3000</p>
+            <button onclick="addToCart('Maple-leaf chain', 3000, 'https://i.pinimg.com/736x/da/3e/29/da3e292a3682c643670e696b47c45561.jpg')">Buy Now</button>        
+          </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/b1/c1/e4/b1c1e4f0bbe6e0b3561c8e77c0cf0810.jpg" alt="chain"  style="height: 50vh; width: 20vw;">
+            <h3>Frozen necklace</h3>
+            <p>simple way to shine.</p>
+            <p>price:2945</p>
+            <button onclick="addToCart('Frozen necklace',2945, 'https://i.pinimg.com/736x/b1/c1/e4/b1c1e4f0bbe6e0b3561c8e77c0cf0810.jpg')">Buy Now</button>       
+           </div>
+        </div>
+      <div class="cont4" style="display: flex;">
+       <div class="product">
+            <img src="https://i.pinimg.com/736x/d4/5f/bf/d45fbf4456bb8480626163b32b454fd9.jpg" alt="ring" style="height: 50vh; width: 20vw;">
+            <h3>Diamong ring</h3>
+            <p>gorgeous diamond, gemstone, plain metal, and textured metal for wedding.</p>
+            <p>price:14000</p>
+            <button onclick="addToCart('Diamond ring',14000 , 'https://i.pinimg.com/736x/d4/5f/bf/d45fbf4456bb8480626163b32b454fd9.jpg')">Buy Now</button>        
+          </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/f5/61/35/f56135d07262fe1f9718770eb3317455.jpg" alt="ring"  style="height: 50vh; width: 20vw;">
+            <h3>wedding ring women</h3>
+            <p>classice but trendy.</p>
+            <p>price:15780</p>
+            <button onclick="addToCart('wedding ring women', 15780, 'https://i.pinimg.com/736x/f5/61/35/f56135d07262fe1f9718770eb3317455.jpg')">Buy Now</button>        
+          </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/65/0d/9e/650d9e57c09ea01562405199cc7b58b1.jpg" alt="ring"  style="height: 50vh; width: 20vw;">
+            <h3>crystal diamond wedding ring women</h3>
+            <p>gorgeous diamond, gemstone, plain metal, and textured metal for wedding.</p>
+            <p>price:25000</p>
+            <button onclick="addToCart('crystal diamond wedding ring',25000, 'https://i.pinimg.com/736x/65/0d/9e/650d9e57c09ea01562405199cc7b58b1.jpg')">Buy Now</button>       
+           </div>
+        </div>
+      <div class="cont4" style="display: flex;">
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/61/cd/2a/61cd2a5c2163e541af5483be8c837a2c.jpg" alt="bracelet" style="height: 50vh; width: 20vw;">
+            <h3>tulip bracelet women</h3>
+            <p>eligant way and simple gold bracelet.</p>
+            <p>price:21000</p>
+            <button onclick="addToCart('tulip bracelet women',21000 , 'https://i.pinimg.com/736x/61/cd/2a/61cd2a5c2163e541af5483be8c837a2c.jpg')">Buy Now</button>        
+          </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/17/6c/d0/176cd09bdbc941a0a135890925300573.jpg" alt="bracelet"  style="height: 50vh; width: 20vw;">
+            <h3>floral design bracelet</h3>
+            <p>mixed of brass and gold gor the eligant structure.</p>
+            <p>price:27000</p>
+            <button onclick="addToCart('floral design bracelet', 27000, 'https://i.pinimg.com/736x/17/6c/d0/176cd09bdbc941a0a135890925300573.jpg')">Buy Now</button>        
+          </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/6d/25/91/6d2591edba12c76a49d7217b2a23a65f.jpg" alt="bracelet"  style="height: 50vh; width: 20vw;">
+            <h3>butterfly bracelet women</h3>
+            <p>crystal diamond with simple structure covered with gold.</p>
+            <p>price:19000</p>
+            <button onclick="addToCart('butterfly bracelet women',19000, 'https://i.pinimg.com/736x/6d/25/91/6d2591edba12c76a49d7217b2a23a65f.jpg')">Buy Now</button>       
+           </div>
+      </div>
+        </section>
+    
+  </main>
+
+  <script src="script.js"></script>
+  <footer>
+    <p>&copy; 2025 KPSS jewellery. All rights reserved.</p>
+  </footer>
+</body>
+</html>

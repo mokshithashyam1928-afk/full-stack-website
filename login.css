@@ -1,0 +1,108 @@
+/* Reset styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: linear-gradient(to right, #4b6cb7, #182848);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 120vh;
+    background-image: url("https://i.pinimg.com/736x/16/7f/58/167f587c524812c614d3a5d7fdd12c7d.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.container {
+    background-color: rgba(100, 98, 66, 0.806);
+    width: 100%;
+    max-width: 400px;
+}
+
+.login-box {
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(10px);
+    padding: 30px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+.login-box h2 {
+    color: #141414;
+    font-size: 26px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: rgba(19, 18, 18, 0.8);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.input-box {
+    margin-bottom: 15px;
+    text-align: left;
+}
+
+.input-box label {
+    color: rgb(15, 15, 15);
+    font-size: 14px;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    background: rgba(247, 243, 243, 0.2);
+    color: #0d0d0dab;
+    outline: none;
+    transition: 0.3s ease-in-out;
+}
+
+.input-box input:focus {
+    background: rgba(209, 151, 151, 0.4);
+    box-shadow: 0px 0px 8px rgba(255, 255, 255, 0.5);
+}
+
+.btn {
+    width: 100%;
+    padding: 12px;
+    background: #9a6310cc;
+    border: none;
+    border-radius: 8px;
+    font-size: 18px;
+    color: rgb(243, 232, 232);
+    cursor: pointer;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: #300707;
+    box-shadow: 0px 4px 12px rgba(222, 157, 60, 0.4);
+}
+
+.register-link {
+    margin-top: 15px;
+    font-size: 14px;
+    color: rgb(20, 20, 20);
+}
+
+.register-link a {
+    color: #080808;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    text-decoration: underline;
+}

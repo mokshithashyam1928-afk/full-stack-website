@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Order Confirmation - KPSS Jewellery</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f8f4f0;
+      margin: 0;
+      padding: 40px;
+      text-align: center;
+    }
+
+    .container {
+      background: white;
+      padding: 30px;
+      max-width: 600px;
+      margin: auto;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    h2 {
+      color: #4a2c1a;
+    }
+
+    .order-summary {
+      margin-top: 20px;
+      text-align: left;
+    }
+
+    .order-summary p {
+      padding: 8px 0;
+      border-bottom: 1px solid #ddd;
+    }
+
+    .tracking {
+      margin-top: 20px;
+      background: #fff4e0;
+      padding: 15px;
+      border-radius: 8px;
+      font-weight: bold;
+      color: #5c3a1f;
+    }
+
+    .home-btn {
+      margin-top: 25px;
+      display: inline-block;
+      padding: 12px 24px;
+      background: #ad884f;
+      color: white;
+      text-decoration: none;
+      border-radius: 6px;
+      transition: background 0.3s ease;
+    }
+
+    .home-btn:hover {
+      background: #825c2d;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2>🎉 Thank You for Your Order!</h2>
+    <p>Your jewellery order has been placed successfully.</p>
+
+    <div class="order-summary" id="order-summary">
+      <h3>🧾 Order Summary:</h3>
+      <!-- Injected by JS -->
+    </div>
+
+    <div class="tracking">
+      📦 Your order is being prepared. Tracking will be updated soon!
+    </div>
+
+    <a href="index.html" class="home-btn">Back to Home</a>
+  </div>
+
+  <script>
+    const invoice = JSON.parse(localStorage.getItem('invoice')) || { items: [], total: 0 };
+    const summaryDiv = document.getElementById('order-summary');
+
+    invoice.items.forEach(item => {
+      const itemP = document.createElement('p');
+      itemP.textContent = `${item.name} - ₹${item.price}`;
+      summaryDiv.appendChild(itemP);
+    });
+
+    const totalP = document.createElement('p');
+    totalP.innerHTML = `<strong>Total: ₹${invoice.total}</strong>`;
+    summaryDiv.appendChild(totalP);
+  </script>
+</body>
+</html>

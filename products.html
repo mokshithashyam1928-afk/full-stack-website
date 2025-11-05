@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KPSS jewellery</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nosifer&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+        }
+        header {
+            background-image: url("https://i.pinimg.com/736x/61/93/ac/6193ac22ae0646b93b0a5672a61a8e2c.jpg");
+            color: rgb(23, 22, 22);
+            padding: 1rem 0;
+            text-align: center;
+            font-family: 'Nosifer';
+        }
+        nav a {
+            color: rgb(8, 8, 8);
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        .container {
+            width: 90%;
+            margin: auto;
+            overflow: hidden;
+            padding: 20px 0;
+        }
+        .product {
+            display: inline-block;
+            width: 30%;
+            margin: 1%;
+            padding: 15px;
+            background: rgb(235, 214, 133);
+            box-shadow: 0 0 10px rgba(105, 28, 28, 0.1);
+            text-align: center;
+            border-radius: 10px;
+        }
+        .product img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+        .product h3 {
+            margin: 10px 0;
+            color: #333;
+        }
+        .product p {
+            color: #743838;
+            font-size: 14px;
+        }
+        .btn {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+        h2{
+            text-align: center;
+            font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            text-decoration: underline;
+            font-weight: bolder;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background: #333;
+            color: white;
+            margin-top: 20px;
+        }
+        button {
+            display: inline-block;
+            padding: 10px 20px;
+            background: #333;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+<body>
+<header>
+    <h1>KPSS jewellery</h1>
+    <nav>
+        <a href="home.html">home</a>
+        <a href="products.html">products</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" id="cart-icon" style="color: black; "><img src="cart.jpg" alt="" style="height: 30px; width:30px ;"><span id="cart-count">0</span></a>
+    </nav>
+</header>
+<div class="container">
+    <h2 id="stationery">KPSS jewellery</h2>
+    <div class="cont1" style="display: flex;">
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/e7/c9/26/e7c92657253bc23ff78d15ac11605648.jpg" alt="chain" style="height: 50vh; width: 20vw;">
+            <h3>chain with earings</h3>
+            <p>good quality of gold with simple rose structured.</p>
+            <p>price:1399</p>
+            <button onclick="addToCart('chain with earings', 1399, 'https://i.pinimg.com/736x/e7/c9/26/e7c92657253bc23ff78d15ac11605648.jpg')">Buy Now</button>
+        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/8a/26/47/8a26474a66147a00cf66684f2bd34b04.jpg" alt="chain" style="height: 50vh; width: 20vw;">
+            <h3>diamond chain with earings</h3>
+            <p>crystal diamond of chain and earings with square-shaped design.</p>
+            <p>price:12000</p>
+            <button onclick="addToCart('diamondchain with earings', 12000, 'https://i.pinimg.com/736x/8a/26/47/8a26474a66147a00cf66684f2bd34b04.jpg')">Buy Now</button>
+        </div>
+        
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/0d/ac/c5/0dacc5aa68795874566b14e0cc0d2fa2.jpg" alt="chain" style="height: 50vh; width: 20vw;">
+            <h3>floral gem chain</h3>
+            <p>chain and earings with floral structure.</p>
+            <p>price:1600</p>
+            <button onclick="addToCart('floral gem chain', 1600, 'https://i.pinimg.com/736x/0d/ac/c5/0dacc5aa68795874566b14e0cc0d2fa2.jpg')">Buy Now</button>        </div>
+    </div>
+    <div class="cont2" style="display: flex;">
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/89/48/4d/89484d7bcc29fec5f336e84ee86a8394.jpg" alt="ring" style="height: 50vh; width: 20vw;">
+            <h3>diamond ring</h3>
+            <p>Premium diamond ring with floral structure.</p>
+            <p>price:14000</p>
+            <button onclick="addToCart('diamond ring',14000, 'https://i.pinimg.com/736x/89/48/4d/89484d7bcc29fec5f336e84ee86a8394.jpg')">Buy Now</button>        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/8a/8f/30/8a8f301b3e036399086817fbd39ddf57.jpg" alt="bracelet" style="height: 50vh; width: 20vw;">
+            <h3>diamond bracelet</h3>
+            <p>Diamond bracelet with floral design.</p>
+            <p>price:16990</p>
+            <button onclick="addToCart('diamond bracelet', 61990, 'https://i.pinimg.com/736x/8a/8f/30/8a8f301b3e036399086817fbd39ddf57.jpg')">Buy Now</button>        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/8e/f1/63/8ef163b8fe01e65be773d31dd8a14e9a.jpg" alt="ring" style="height: 50vh; width: 20vw;">
+            <h3>gold ring</h3>
+            <p>gold ring with the purple floral design on top.</p>
+            <p>price:17760</p>
+            <button onclick="addToCart('gold ring', 17760, 'https://i.pinimg.com/736x/8e/f1/63/8ef163b8fe01e65be773d31dd8a14e9a.jpg')">Buy Now</button>        </div>
+    </div>
+    <div class="cont3" style="display: flex;">
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/51/51/44/515144ff6005f8c64a94f693823429b2.jpg" alt="ring" style="height: 50vh; width: 20vw;">
+            <h3>diamond ring</h3>
+            <p>gold ring with the white crystal diamond with butterfly design.</p>
+            <p>price:13600</p>
+            <button onclick="addToCart('diamond ring', 13600, 'https://i.pinimg.com/736x/51/51/44/515144ff6005f8c64a94f693823429b2.jpg')">Buy Now</button>        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/80/b7/9a/80b79ac0c5c6cbaabcec3ed374fd6fed.jpg" alt="jewellery set"  style="height: 50vh; width: 20vw;">
+            <h3>gold jewellery set</h3>
+            <p> perple gem gold jewellery set .</p>
+            <p>price:12600</p>
+            <button onclick="addToCart('gold jewellery', 12600, 'https://i.pinimg.com/736x/80/b7/9a/80b79ac0c5c6cbaabcec3ed374fd6fed.jpg')">Buy Now</button>        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/01/0f/95/010f956c298c7f84565862d6854c7f47.jpg" alt="earings"  style="height: 50vh; width: 20vw;">
+            <h3>diamond earings</h3>
+            <p>diamond earings with the butterfly design.</p>
+            <p>price:24000</p>
+            <button onclick="addToCart('diamond earings', 24000, 'https://i.pinimg.com/736x/01/0f/95/010f956c298c7f84565862d6854c7f47.jpg')">Buy Now</button>        </div>
+    </div>
+    <div class="cont4" style="display: flex;">
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/3b/b5/05/3bb5056dbde371a6f1f8fbb56dca7baa.jpg" alt="bracelet" style="height: 50vh; width: 20vw;">
+            <h3>Diamond bracelet</h3>
+            <p>diamond  bracelet with leaf design.</p>
+            <p>price:31000</p>
+            <button onclick="addToCart('diamond and gold bracelet',31000, 'https://i.pinimg.com/736x/3b/b5/05/3bb5056dbde371a6f1f8fbb56dca7baa.jpg')">Buy Now</button>        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/08/a9/7c/08a97c0324d1fa73a633360077150610.jpg" alt="chain"  style="height: 50vh; width: 20vw;">
+            <h3>chain</h3>
+            <p>simple silver chain with the tulip pendent.</p>
+            <p>price:10345</p>
+            <button onclick="addToCart('chain', 10345, 'https://i.pinimg.com/736x/08/a9/7c/08a97c0324d1fa73a633360077150610.jpg')">Buy Now</button>        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/29/22/e4/2922e401f9aee7373f8bb5fa6639e14d.jpg" alt="ring"  style="height: 50vh; width: 20vw;">
+            <h3>diamong ring</h3>
+            <p>diamond ring with tulip gem stone on it.</p>
+            <p>price:25000</p>
+            <button onclick="addToCart('diamond ring', 25000, 'https://i.pinimg.com/736x/29/22/e4/2922e401f9aee7373f8bb5fa6639e14d.jpg')">Buy Now</button>        </div>
+    </div>
+    <div class="cont5" style="display: flex;">
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/2c/97/e0/2c97e01667637597fdf913c151af661a.jpg" alt="bracelet" style="height: 50vh; width: 20vw;">
+            <h3>gold bracelet</h3>
+            <p>gold bracelet with floral design.</p>
+            <p>price:50000</p>
+            <button onclick="addToCart('gold bracelet',50000, 'https://i.pinimg.com/736x/2c/97/e0/2c97e01667637597fdf913c151af661a.jpg')">Buy Now</button>        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/1e/3b/c7/1e3bc72875cfabfed02d4491061203f3.jpg" alt="bracelet"  style="height: 50vh; width: 20vw;">
+            <h3>gold bracelet</h3>
+            <p>simple gold bracelet with butterfly design.</p>
+            <p>price:79900</p>
+            <button onclick="addToCart('gold bracelet', 79900, 'https://i.pinimg.com/736x/1e/3b/c7/1e3bc72875cfabfed02d4491061203f3.jpg')">Buy Now</button>        </div>
+        <div class="product">
+            <img src="https://i.pinimg.com/736x/81/25/45/812545403ac407a98940373cf4f99df9.jpg" alt="bangle"  style="height: 50vh; width: 20vw;">
+            <h3>gold & diamond bangle</h3>
+            <p>simple gold and diamondbangle.</p>
+            <p>price:81000</p>
+            <button onclick="addToCart('gold & diamond bangle', 81000, 'https://i.pinimg.com/736x/81/25/45/812545403ac407a98940373cf4f99df9.jpg')">Buy Now</button>        </div>
+    </div>
+    </div>
+        
+    <script src="script.js"></script>
+
+    <footer>
+        <p>&copy; KPSS jewellery.</p>
+    </footer>
+</body>
+</html>
